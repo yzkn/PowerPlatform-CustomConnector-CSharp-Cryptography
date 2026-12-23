@@ -1,11 +1,16 @@
 POST /enc
 {
   "password": "password",
-  "salt": "saltsalt",
   "plaintext": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 }
 
 POST /dec
+{
+  "password": "password",
+  "encrypted": "<Enc が返した encrypted>"
+}
+
+POST /dec (1.0.0.0 で作った暗号文)
 {
   "password": "password",
   "salt": "saltsalt",
